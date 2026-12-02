@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T02:16:11.076Z",
-  "catalogue_hash": "1c8ef1bcc7a17b34b21f8447f0c13d23a578479efacbb4b8b04485df842c0cb2",
+  "generated_at": "2026-12-02T02:15:27.403Z",
+  "catalogue_hash": "0bcd767b853bdc5b90f34414e3eb8ce75c26cbe703b8a377b8d292a95416106f",
   "model_count": 13,
   "models": [
     {
@@ -594,68 +594,6 @@
     },
     {
       "provider": "openrouter",
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "capabilities": [
-        "multimodal_understanding",
-        "text_generation"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "context_length": 1048576,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "access": {
-        "type": "hosted_free",
-        "pricing": {
-          "prompt": "0",
-          "completion": "0"
-        },
-        "limits": null
-      },
-      "classification": {
-        "basis": "provider_modality",
-        "confidence": "medium"
-      },
-      "source": {
-        "catalogue": "https://openrouter.ai/api/v1/models",
-        "model_url": "https://openrouter.ai/particle-ai/particle-1:free"
-      },
-      "metadata": {
-        "canonical_slug": "particle-ai/particle-1-20261027",
-        "hugging_face_id": null,
-        "created": 1793207893,
-        "knowledge_cutoff": null,
-        "expiration_date": null
-      }
-    },
-    {
-      "provider": "openrouter",
       "id": "recursive/flint-v1.0:free",
       "name": "Recursive: Flint (free)",
       "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
@@ -702,6 +640,49 @@
         "canonical_slug": "recursive/flint-v1.0-20261021",
         "hugging_face_id": "RecursiveSI/flint",
         "created": 1792622765,
+        "knowledge_cutoff": null,
+        "expiration_date": null
+      }
+    },
+    {
+      "provider": "openrouter",
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+      "capabilities": [
+        "text_generation"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "context_length": 1000000,
+      "supported_parameters": [
+        "tool_choice",
+        "tools"
+      ],
+      "access": {
+        "type": "hosted_free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "limits": null
+      },
+      "classification": {
+        "basis": "provider_modality",
+        "confidence": "medium"
+      },
+      "source": {
+        "catalogue": "https://openrouter.ai/api/v1/models",
+        "model_url": "https://openrouter.ai/scaledown/toolcall:free"
+      },
+      "metadata": {
+        "canonical_slug": "scaledown/toolcall-20261201",
+        "hugging_face_id": null,
+        "created": 1796133865,
         "knowledge_cutoff": null,
         "expiration_date": null
       }
