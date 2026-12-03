@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T02:15:27.403Z",
-  "catalogue_hash": "0bcd767b853bdc5b90f34414e3eb8ce75c26cbe703b8a377b8d292a95416106f",
-  "model_count": 13,
+  "generated_at": "2026-12-03T02:16:00.000Z",
+  "catalogue_hash": "3d8495577bb1f9c7f91872c53feedfd4451c74c9a8572e4de082bd84bab6c1a1",
+  "model_count": 14,
   "models": [
+    {
+      "provider": "openrouter",
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "description": "This model always redirects to the latest model in the Flint family.",
+      "capabilities": [
+        "text_generation"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "context_length": 262144,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "access": {
+        "type": "hosted_free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "limits": null
+      },
+      "classification": {
+        "basis": "provider_modality",
+        "confidence": "medium"
+      },
+      "source": {
+        "catalogue": "https://openrouter.ai/api/v1/models",
+        "model_url": "https://openrouter.ai/~recursive/flint-latest:free"
+      },
+      "metadata": {
+        "canonical_slug": "~recursive/flint-latest",
+        "hugging_face_id": null,
+        "created": 1796252847,
+        "knowledge_cutoff": "2026-06-01",
+        "expiration_date": null
+      }
+    },
     {
       "provider": "openrouter",
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -594,9 +646,9 @@
     },
     {
       "provider": "openrouter",
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
       "capabilities": [
         "text_generation"
       ],
@@ -634,13 +686,13 @@
       },
       "source": {
         "catalogue": "https://openrouter.ai/api/v1/models",
-        "model_url": "https://openrouter.ai/recursive/flint-v1.0:free"
+        "model_url": "https://openrouter.ai/recursive/flint-v1.1:free"
       },
       "metadata": {
-        "canonical_slug": "recursive/flint-v1.0-20261021",
-        "hugging_face_id": "RecursiveSI/flint",
-        "created": 1792622765,
-        "knowledge_cutoff": null,
+        "canonical_slug": "recursive/flint-v1.1-20261202",
+        "hugging_face_id": "RecursiveSI/flint-v1.1",
+        "created": 1796248465,
+        "knowledge_cutoff": "2026-06-01",
         "expiration_date": null
       }
     },
