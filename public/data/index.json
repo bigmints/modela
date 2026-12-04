@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:16:00.000Z",
-  "catalogue_hash": "3d8495577bb1f9c7f91872c53feedfd4451c74c9a8572e4de082bd84bab6c1a1",
-  "model_count": 14,
+  "generated_at": "2026-12-04T02:15:34.993Z",
+  "catalogue_hash": "585c74820a189cfea8949f0294918d3192f161229f2174595c8e3cd4e43c0049",
+  "model_count": 15,
   "catalogue": "data/catalog.json",
   "feeds": {
     "chat": {
       "path": "data/chat.json",
-      "model_count": 14
+      "model_count": 15
     },
     "tts": {
       "path": "data/tts.json",
@@ -35,7 +35,7 @@
     },
     "hosted-free": {
       "path": "data/hosted-free.json",
-      "model_count": 14
+      "model_count": 15
     }
   }
 }

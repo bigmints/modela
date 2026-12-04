@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:16:00.000Z",
-  "catalogue_hash": "3d8495577bb1f9c7f91872c53feedfd4451c74c9a8572e4de082bd84bab6c1a1",
-  "model_count": 14,
+  "generated_at": "2026-12-04T02:15:34.993Z",
+  "catalogue_hash": "585c74820a189cfea8949f0294918d3192f161229f2174595c8e3cd4e43c0049",
+  "model_count": 15,
   "sources": [
     {
       "source": "openrouter",
-      "discovered": 469,
-      "accepted": 14
+      "discovered": 468,
+      "accepted": 15
     }
   ],
   "models": [
@@ -647,6 +647,68 @@
         "canonical_slug": "openrouter/free",
         "hugging_face_id": "",
         "created": 1769917427,
+        "knowledge_cutoff": null,
+        "expiration_date": null
+      }
+    },
+    {
+      "provider": "openrouter",
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "capabilities": [
+        "multimodal_understanding",
+        "text_generation"
+      ],
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "access": {
+        "type": "hosted_free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "limits": null
+      },
+      "classification": {
+        "basis": "provider_modality",
+        "confidence": "medium"
+      },
+      "source": {
+        "catalogue": "https://openrouter.ai/api/v1/models",
+        "model_url": "https://openrouter.ai/particle-ai/particle-1:free"
+      },
+      "metadata": {
+        "canonical_slug": "particle-ai/particle-1-20261027",
+        "hugging_face_id": null,
+        "created": 1793207893,
         "knowledge_cutoff": null,
         "expiration_date": null
       }
