@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:15:34.993Z",
-  "catalogue_hash": "585c74820a189cfea8949f0294918d3192f161229f2174595c8e3cd4e43c0049",
-  "model_count": 15,
+  "generated_at": "2026-12-05T02:15:34.388Z",
+  "catalogue_hash": "c4d1b1f5cf96644ee02cbc1eeb53403d7efb6e3313bad41cc856fd574b6420b1",
+  "model_count": 16,
   "models": [
     {
       "provider": "openrouter",
@@ -797,6 +797,62 @@
         "canonical_slug": "scaledown/toolcall-20261201",
         "hugging_face_id": null,
         "created": 1796133865,
+        "knowledge_cutoff": null,
+        "expiration_date": null
+      }
+    },
+    {
+      "provider": "openrouter",
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "capabilities": [
+        "multimodal_understanding",
+        "text_generation"
+      ],
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "context_length": 1048576,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "access": {
+        "type": "hosted_free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "limits": null
+      },
+      "classification": {
+        "basis": "provider_modality",
+        "confidence": "medium"
+      },
+      "source": {
+        "catalogue": "https://openrouter.ai/api/v1/models",
+        "model_url": "https://openrouter.ai/stealth/tinsel-alpha"
+      },
+      "metadata": {
+        "canonical_slug": "stealth/tinsel-alpha",
+        "hugging_face_id": null,
+        "created": 1796352012,
         "knowledge_cutoff": null,
         "expiration_date": null
       }
