@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:15:34.388Z",
-  "catalogue_hash": "c4d1b1f5cf96644ee02cbc1eeb53403d7efb6e3313bad41cc856fd574b6420b1",
-  "model_count": 16,
+  "generated_at": "2026-12-08T02:15:37.187Z",
+  "catalogue_hash": "037b53ab51f99acbfca5f13f7776d3e0903dbed792e4f515d716f2e20b057752",
+  "model_count": 15,
   "sources": [
     {
       "source": "openrouter",
-      "discovered": 472,
-      "accepted": 16
+      "discovered": 469,
+      "accepted": 15
     }
   ],
   "models": [
@@ -60,57 +60,6 @@
         "hugging_face_id": null,
         "created": 1796252847,
         "knowledge_cutoff": "2026-06-01",
-        "expiration_date": null
-      }
-    },
-    {
-      "provider": "openrouter",
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-      "capabilities": [
-        "text_generation"
-      ],
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "context_length": 1024000,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "access": {
-        "type": "hosted_free",
-        "pricing": {
-          "prompt": "0",
-          "completion": "0"
-        },
-        "limits": null
-      },
-      "classification": {
-        "basis": "provider_modality",
-        "confidence": "medium"
-      },
-      "source": {
-        "catalogue": "https://openrouter.ai/api/v1/models",
-        "model_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free"
-      },
-      "metadata": {
-        "canonical_slug": "baidu/ernie-5.5-flash-preview-20261110",
-        "hugging_face_id": "baidu/ERNIE-5.5-Flash-Preview",
-        "created": 1794333533,
-        "knowledge_cutoff": null,
         "expiration_date": null
       }
     },
@@ -608,6 +557,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_completion_tokens",
         "max_tokens",
@@ -671,6 +621,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "min_p",
@@ -861,7 +812,7 @@
         "hugging_face_id": null,
         "created": 1796352012,
         "knowledge_cutoff": null,
-        "expiration_date": null
+        "expiration_date": "2026-12-08"
       }
     }
   ]
