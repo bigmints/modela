@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T02:16:15.309Z",
-  "catalogue_hash": "2d0a5493a2e813c5a0316b32abe4130eaebaea95828e9b648f1df5fe66905126",
+  "generated_at": "2026-12-15T02:15:57.456Z",
+  "catalogue_hash": "4e933f206469611764527d57b990b35de20955473ceae82b0f6fd2f8faa6857b",
   "model_count": 14,
   "models": [
     {
@@ -53,6 +53,64 @@
         "hugging_face_id": null,
         "created": 1796252847,
         "knowledge_cutoff": "2026-06-01",
+        "expiration_date": null
+      }
+    },
+    {
+      "provider": "openrouter",
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "capabilities": [
+        "text_generation"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "access": {
+        "type": "hosted_free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "limits": null
+      },
+      "classification": {
+        "basis": "provider_modality",
+        "confidence": "medium"
+      },
+      "source": {
+        "catalogue": "https://openrouter.ai/api/v1/models",
+        "model_url": "https://openrouter.ai/~z-ai/glm-latest:free"
+      },
+      "metadata": {
+        "canonical_slug": "~z-ai/glm-latest",
+        "hugging_face_id": null,
+        "created": 1787151053,
+        "knowledge_cutoff": null,
         "expiration_date": null
       }
     },
@@ -158,108 +216,6 @@
         "canonical_slug": "google/gemma-4-31b-it-20260402",
         "hugging_face_id": "google/gemma-4-31B-it",
         "created": 1775148486,
-        "knowledge_cutoff": null,
-        "expiration_date": null
-      }
-    },
-    {
-      "provider": "openrouter",
-      "id": "google/lyria-3-clip-preview",
-      "name": "Google: Lyria 3 Clip Preview",
-      "description": "30 second duration clips are priced at $0.04 per clip. Lyria 3 is Google's family of music generation models, available through the Gemini API. With Lyria 3, you can generate...",
-      "capabilities": [
-        "audio_generation",
-        "multimodal_understanding",
-        "music_generation",
-        "text_generation"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "audio",
-        "text"
-      ],
-      "context_length": 1048576,
-      "supported_parameters": [
-        "max_tokens",
-        "response_format",
-        "seed",
-        "temperature",
-        "top_p"
-      ],
-      "access": {
-        "type": "hosted_free",
-        "pricing": {
-          "prompt": "0",
-          "completion": "0"
-        },
-        "limits": null
-      },
-      "classification": {
-        "basis": "provider_modality",
-        "confidence": "medium"
-      },
-      "source": {
-        "catalogue": "https://openrouter.ai/api/v1/models",
-        "model_url": "https://openrouter.ai/google/lyria-3-clip-preview"
-      },
-      "metadata": {
-        "canonical_slug": "google/lyria-3-clip-preview-20260330",
-        "hugging_face_id": null,
-        "created": 1774907255,
-        "knowledge_cutoff": null,
-        "expiration_date": null
-      }
-    },
-    {
-      "provider": "openrouter",
-      "id": "google/lyria-3-pro-preview",
-      "name": "Google: Lyria 3 Pro Preview",
-      "description": "Full-length songs are priced at $0.08 per song. Lyria 3 is Google's family of music generation models, available through the Gemini API. With Lyria 3, you can generate high-quality, 48kHz...",
-      "capabilities": [
-        "audio_generation",
-        "multimodal_understanding",
-        "music_generation",
-        "text_generation"
-      ],
-      "input_modalities": [
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "audio",
-        "text"
-      ],
-      "context_length": 1048576,
-      "supported_parameters": [
-        "max_tokens",
-        "response_format",
-        "seed",
-        "temperature",
-        "top_p"
-      ],
-      "access": {
-        "type": "hosted_free",
-        "pricing": {
-          "prompt": "0",
-          "completion": "0"
-        },
-        "limits": null
-      },
-      "classification": {
-        "basis": "provider_modality",
-        "confidence": "medium"
-      },
-      "source": {
-        "catalogue": "https://openrouter.ai/api/v1/models",
-        "model_url": "https://openrouter.ai/google/lyria-3-pro-preview"
-      },
-      "metadata": {
-        "canonical_slug": "google/lyria-3-pro-preview-20260330",
-        "hugging_face_id": null,
-        "created": 1774907286,
         "knowledge_cutoff": null,
         "expiration_date": null
       }
@@ -743,6 +699,64 @@
         "canonical_slug": "scaledown/toolcall-20261201",
         "hugging_face_id": null,
         "created": 1796133865,
+        "knowledge_cutoff": null,
+        "expiration_date": null
+      }
+    },
+    {
+      "provider": "openrouter",
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "capabilities": [
+        "text_generation"
+      ],
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "context_length": 1048576,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "access": {
+        "type": "hosted_free",
+        "pricing": {
+          "prompt": "0",
+          "completion": "0"
+        },
+        "limits": null
+      },
+      "classification": {
+        "basis": "provider_modality",
+        "confidence": "medium"
+      },
+      "source": {
+        "catalogue": "https://openrouter.ai/api/v1/models",
+        "model_url": "https://openrouter.ai/z-ai/glm-5.3:free"
+      },
+      "metadata": {
+        "canonical_slug": "z-ai/glm-5.3-20260816",
+        "hugging_face_id": "zai-org/GLM-5.3",
+        "created": 1787086655,
         "knowledge_cutoff": null,
         "expiration_date": null
       }
