@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:15:37.806Z",
-  "catalogue_hash": "e8728e0ec5e96e00355e74b5022ab3599c40e5260f8cba6165574b57868f79fc",
-  "model_count": 15,
+  "generated_at": "2026-12-17T02:15:51.481Z",
+  "catalogue_hash": "0311ccded2ba1ec9e0b7aee773e2ad8f07cd6623a06d1c3e0b803594b311cc13",
+  "model_count": 14,
   "models": [
     {
       "provider": "openrouter",
@@ -278,65 +278,6 @@
         "created": 1794009477,
         "knowledge_cutoff": null,
         "expiration_date": null
-      }
-    },
-    {
-      "provider": "openrouter",
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
-      "capabilities": [
-        "multimodal_understanding",
-        "text_generation"
-      ],
-      "input_modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "context_length": 1048576,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "access": {
-        "type": "hosted_free",
-        "pricing": {
-          "prompt": "0",
-          "completion": "0"
-        },
-        "limits": null
-      },
-      "classification": {
-        "basis": "provider_modality",
-        "confidence": "medium"
-      },
-      "source": {
-        "catalogue": "https://openrouter.ai/api/v1/models",
-        "model_url": "https://openrouter.ai/meta/muse-ember-1.1:free"
-      },
-      "metadata": {
-        "canonical_slug": "meta/muse-ember-1.1-20261208",
-        "hugging_face_id": null,
-        "created": 1796741635,
-        "knowledge_cutoff": null,
-        "expiration_date": "2026-12-16"
       }
     },
     {
