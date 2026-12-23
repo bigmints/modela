@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T02:15:25.908Z",
-  "catalogue_hash": "f58c626a6202a4f3a47806f69746489936ee7b95a9fcd276a9d087f0fcd67fe7",
+  "generated_at": "2026-12-23T02:15:31.971Z",
+  "catalogue_hash": "dc6f105055de70c4e30ce3c8f8d94dddd17efbd1a2c307855368af5328e5f5b0",
   "model_count": 15,
   "catalogue": "data/catalog.json",
   "feeds": {
