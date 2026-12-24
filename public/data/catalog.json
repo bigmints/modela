@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T02:15:31.971Z",
-  "catalogue_hash": "dc6f105055de70c4e30ce3c8f8d94dddd17efbd1a2c307855368af5328e5f5b0",
+  "generated_at": "2026-12-24T02:15:30.656Z",
+  "catalogue_hash": "61c62f5df04dba52f783ac92a630fdf0f522d388aaf4ec6533c7b13aae4969a4",
   "model_count": 15,
   "sources": [
     {
       "source": "openrouter",
-      "discovered": 488,
+      "discovered": 489,
       "accepted": 15
     }
   ],
@@ -118,7 +118,7 @@
         "hugging_face_id": null,
         "created": 1787151053,
         "knowledge_cutoff": null,
-        "expiration_date": "2027-01-07"
+        "expiration_date": null
       }
     },
     {
@@ -826,7 +826,7 @@
         "hugging_face_id": "zai-org/GLM-5.3",
         "created": 1787086655,
         "knowledge_cutoff": null,
-        "expiration_date": "2027-01-07"
+        "expiration_date": null
       }
     }
   ]
